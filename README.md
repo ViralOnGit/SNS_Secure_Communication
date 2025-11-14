@@ -1,12 +1,6 @@
-# SNS Assignment 2 – Secure Communication System
 
 This project implements a secure communication system between a doctor server and patient clients. It uses network programming with sockets, multithreading, and cryptographic techniques including ElGamal digital signatures and AES encryption to ensure secure authentication and communication. The implementation follows the requirements outlined in the assignment.
 
-| Team Member    | Roll Numver |
-|----------------|-------------|
-| Adarsh Sharma  | 2024201066  |
-| Viral Shah     | 2024201014  |
-| Aashrey Jain   | 2024202012  |
 
 ## Features
 
