@@ -107,13 +107,11 @@ Whenever the session key verification is mismatched between Doctor & patient, Do
 
 The following opcodes are used throughout the system as defined in the assignment:
 
-| Code                  | Message / Identifier                     | Description                                                    |
-|-----------------------|------------------------------------------|----------------------------------------------------------------|
-| 
-| OPCODE: 10            | KEY_VERIFICATION                         | Key verification message.                                      |
-| OPCODE: 20            | SESSION_TOKEN_SUCCESS_MESSAGE            | Session token validation success indicator.                    |
-| OPCODE: 30            | GROUP_KEY                                | Group key message used during group key distribution.          |
-| OPCODE: 40            | ENC_MSG                                  | Encrypted message indicator.                                   |
-| OPCODE: 50            | DEC_MSG                                  | Decrypted message indicator.                                   |
-| OPCODE: 60            | DISCONNECT_SUCCESS_MESSAGE               | Disconnect success confirmation message.                       |
-
+| **Code** | **Message / Identifier** | **Description** |
+| -------- | ------------------------ | --------------- |
+| 10 | `KEY_VERIFICATION` | Key verification message. |
+| 20 | `SESSION_TOKEN_SUCCESS_MESSAGE` | Session token validation success indicator. |
+| 30 | `GROUP_KEY` | Group key message used during group key distribution. |
+| 40 | `ENC_MSG` | Encrypted message indicator. |
+| 50 | `DEC_MSG` | Decrypted message indicator. |
+| 60 | `DISCONNECT_SUCCESS_MESSAGE` | Disconnect success confirmation message. |
